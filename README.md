@@ -89,7 +89,7 @@ cd inkipite
 
 The installer builds a single jar, copies it to `~/inkipite/app` and adds **Inkipite** to your application menu. Run `install.sh` again to update after pulling changes.
 
-The launcher opens Inkipite in a window of its own (no tabs, no address bar) through Chromium, Google Chrome, Brave or Edge, with a separate browser profile in `~/inkipite/window`, so it never mixes with your everyday browser. Closing that window stops Inkipite too. Without either, it opens a Firefox tab, or the default browser. To pick another browser, set `INKIPITE_BROWSER`, for example `INKIPITE_BROWSER=firefox ~/inkipite/app/inkipite.sh`. On Windows the window opens through Edge, or Chrome when Edge is missing.
+The launcher opens Inkipite in a window of its own (no tabs, no address bar) through Chromium, Google Chrome, Brave or Edge, with a separate browser profile in `~/inkipite/window`, so it never mixes with your everyday browser. Closing that window stops Inkipite too. Without any of them, it opens a Firefox tab, or the default browser. To pick another browser, set `INKIPITE_BROWSER`, for example `INKIPITE_BROWSER=firefox ~/inkipite/app/inkipite.sh`. On Windows the window opens through Edge, or Chrome when Edge is missing.
 
 **Windows:** clone the repository and double-click `scripts\windows\install.cmd`. It builds the app and installs it the same way as the package.
 
